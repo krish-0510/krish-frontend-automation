@@ -1,0 +1,26 @@
+{
+  "name": "krish-frontend",
+  "version": "1.0.3",
+  "description": "CLI to scaffold the frontend project (Vite + React + Tailwind) as you specified",
+  "bin": {
+    "krish-frontend": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "scaffold",
+    "cli",
+    "vite",
+    "react",
+    "tailwind",
+    "frontend"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
